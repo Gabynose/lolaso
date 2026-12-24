@@ -64,8 +64,8 @@ for (const img of $$('.shot img')) {
   img.dataset.name = nameOf(img)
   watcher.observe(img)
 }
-$$('.model').forEach(film => watcher.observe(film))
-const refreshAll = () => $$('.shot img, .model').forEach(refresh)
+$$('video.model').forEach(film => watcher.observe(film))
+const refreshAll = () => $$('.shot img, video.model').forEach(refresh)
 calm.addEventListener('change', refreshAll)
 
 const press = (buttons, chosen) => buttons.forEach(b => b.setAttribute('aria-pressed', b === chosen))
@@ -95,10 +95,14 @@ document.addEventListener('click', event => {
   // The emblem and the medal follow the choice.
   if (set) {
     const film = document.querySelector(`.${button.dataset.for}`)
-    film.poster = `3d/${set}.webp`
-    film.src = `3d/${set}.mp4`
+    // The emblems are the official pictures: only the medals of the bot turn.
+    if (film.matches('img')) film.src = `img/league-${set}.webp`
+    else {
+      film.poster = `3d/${set}.webp`
+      film.src = `3d/${set}.mp4`
+      refresh(film)
+    }
     if (!calm.matches) film.animate({ opacity: [0, 1] }, 300)
-    refresh(film)
     if (button.hasAttribute('aria-pressed')) press($$('[data-set]', button.closest('ul')), button)
     // A new level starts with its first example.
     else $$(`#${button.getAttribute('aria-controls')} [data-set]`).forEach((b, i) => b.setAttribute('aria-pressed', i === 0))
