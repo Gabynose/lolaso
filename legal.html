@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidad y términos de Lolaso</title>
+<meta name="description" content="Qué datos guarda Lolaso, para qué los usa, cómo borrarlos y las condiciones de uso.">
+<meta name="theme-color" content="#121017">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="styles.css">
+<style>
+.legal { width: min(720px, 100vw - 48px); margin-inline: auto; padding: 32px 0 80px; }
+.legal h1 { margin: 48px 0 16px; font-size: clamp(34px, 5vw, 52px); }
+.legal h2 { margin: 48px 0 12px; font-size: 26px; }
+.legal p, .legal li { margin-bottom: 12px; color: var(--soft); }
+.legal ul { padding-left: 20px; list-style: disc; }
+.legal main a { color: var(--text); text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="legal">
+<a class="brand" href="./"><img src="img/avatar.webp" width="160" height="160" alt="">Lolaso</a>
+<main>
+<h1>Privacidad y términos</h1>
+<p>Última actualización: 24 de diciembre de 2026. Lolaso es gratis y hoy funciona en un solo servidor privado de Discord.</p>
+
+<h2>Qué datos guarda</h2>
+<ul>
+<li><strong>De quien vincula una cuenta:</strong> su ID de Discord, su Riot ID, el identificador de jugador que entrega Riot y la región.</li>
+<li><strong>De sus partidas:</strong> ligas, LP, rachas, estadísticas, logros y las imágenes del último resultado publicado.</li>
+<li><strong>De lo que elige en el bot:</strong> preferencias, perfil, campeones marcados y notas sobre jugadores que sigue. De esos jugadores guarda el Riot ID y el identificador.</li>
+<li><strong>De otros jugadores de sus partidas:</strong> en el historial guarda solo campeón, rol, equipo y asesinatos, sin quiénes son. Las imágenes de un resultado sí pueden mostrar sus nombres.</li>
+</ul>
+<p>No pide ni guarda contraseñas. No lee el contenido de los mensajes del servidor: para un logro cuenta en qué días escribió cada persona vinculada.</p>
+
+<h2>Para qué los usa</h2>
+<p>Solo para mostrar en Discord los avisos, perfiles y tablas del bot. No vende datos ni los usa para publicidad. Consulta la información de las partidas en la API oficial de Riot Games y publica los mensajes a través de Discord.</p>
+
+<h2>Cómo borrarlos</h2>
+<p><code>/unlink</code> borra los datos de la cuenta. Con la última cuenta se borran también el nivel, el perfil y los logros. Las preferencias, los campeones marcados y las notas quedan guardados: para borrarlos, pedilo en <a href="https://github.com/Gabynose/lolaso/issues">la página de contacto</a>. Es pública, así que no escribas ahí datos personales.</p>
+<p>Los mensajes ya publicados quedan en Discord, donde los puede borrar quien administra el servidor.</p>
+
+<h2>Términos de uso</h2>
+<ul>
+<li>Vinculá solo cuentas tuyas. Al hacerlo aceptás que el bot anuncie tus partidas en el servidor. Podés limitarlo en <code>/preferencias</code>.</li>
+<li>No uses el bot para molestar a otros jugadores ni para intentar identificar a quien juega en modo streamer.</li>
+<li>El servicio se ofrece como está. Puede fallar, cambiar o dejar de funcionar, por ejemplo si Riot o Discord cambian sus servicios.</li>
+<li>También se aplican las condiciones de Riot Games y de Discord.</li>
+</ul>
+
+<h2>Contacto</h2>
+<p>Para consultas o pedidos, usá <a href="https://github.com/Gabynose/lolaso/issues">la página de contacto</a>.</p>
+
+<div lang="en">
+<h2>Summary in English</h2>
+<p>Lolaso stores the Discord ID, Riot ID and player identifier of members who link their own account, along with their ranks, match statistics and bot settings. It uses them only to show notices and profiles in Discord. It never asks for passwords, sells no data and shows no ads. <code>/unlink</code> deletes the account data; the remaining settings and notes are deleted on request through the <a href="https://github.com/Gabynose/lolaso/issues">contact page</a>.</p>
+<p>Lolaso isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+</div>
+</main>
+</div>
+</body>
+</html>
