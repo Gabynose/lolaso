@@ -138,7 +138,7 @@ for (const box of $$('[data-tabs]')) {
   })
 }
 
-// ---------- /logros: the menu, the filters and the pages, as in Discord ----------
+// ---------- /achievements: the menu, the filters and the pages, as in Discord ----------
 for (const box of $$('[data-logros]')) {
   const [img, menu, pages] = [box.querySelector('.slot img'), box.querySelector('select'), box.querySelector('.pages')]
   const filters = $$('[data-filter]', box)
