@@ -190,6 +190,17 @@ function zoom(img) {
 }
 dialog.addEventListener('click', event => { if (!event.target.closest('img, button')) dialog.close() })
 
+// ---------- The presentation video: it has sound, so it plays only when somebody asks ----------
+const film = document.querySelector('.film video')
+const cover = document.querySelector('.film button')
+film.controls = cover.hidden = false
+film.addEventListener('play', () => { film.controls = cover.hidden = true })
+for (const link of $$('[data-watch]')) link.addEventListener('click', () => {
+  film.controls = true
+  film.play().catch(() => {})
+  film.focus({ preventScroll: true })
+})
+
 // ---------- Pause and menu ----------
 const pause = document.querySelector('.pause')
 pause.hidden = calm.matches
