@@ -1,4 +1,4 @@
-// Invitation of the bot. While it is empty, every "Agregar a Discord" reads "Próximamente" and goes nowhere.
+// Invitation of the bot. While it is empty, the buttons lead to the news server, as index.html says.
 // To open the bot to everybody, put here the invitation link that Discord gives.
 const INVITE_URL = ''
 
@@ -8,9 +8,7 @@ const byId = id => document.getElementById(id)
 if (INVITE_URL) {
   for (const link of $$('[data-invite]')) {
     link.href = INVITE_URL
-    link.removeAttribute('role')
-    link.removeAttribute('aria-disabled')
-    link.querySelector('small').remove()
+    link.querySelector('span').textContent = 'Agregar a Discord'
   }
 }
 
@@ -60,12 +58,12 @@ function show(img, name) {
   refresh(img)
 }
 
-for (const img of $$('.shot img')) {
+for (const img of $$('.shot img, .home img')) {
   img.dataset.name = nameOf(img)
   watcher.observe(img)
 }
 $$('video.model').forEach(film => watcher.observe(film))
-const refreshAll = () => $$('.shot img, video.model').forEach(refresh)
+const refreshAll = () => $$('.shot img, .home img, video.model').forEach(refresh)
 calm.addEventListener('change', refreshAll)
 
 const press = (buttons, chosen) => buttons.forEach(b => b.setAttribute('aria-pressed', b === chosen))
