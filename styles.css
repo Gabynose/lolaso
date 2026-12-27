@@ -214,6 +214,8 @@ main > .hero { --u: min(1vw, 1.6vh, 16px); display: grid; grid-template-columns:
 
 .profile { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 64px; }
 .profile .say { align-self: start; position: sticky; top: 120px; padding-top: 8px; }
+/* Low enough for the next profile to show, so that it reads as a chat to scroll. */
+.feed { height: min(840px, 82vh); margin-bottom: 14px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: #1c1d20 transparent; }
 .format { display: inline-flex; margin-top: 26px; padding: 4px; border: 1px solid var(--hair); border-radius: 12px; }
 .format button { min-height: 40px; padding: 0 20px; border: 0; border-radius: 9px; background: none; color: var(--soft); font-weight: 600; }
 .format button:hover { color: var(--text); } .format [aria-pressed=true] { background: #fff; color: rgb(19, 17, 24) !important; }
@@ -300,6 +302,7 @@ main > .hero { --u: min(1vw, 1.6vh, 16px); display: grid; grid-template-columns:
   .post > .av { grid-row: span 2; align-self: start; } .private .av { grid-row: span 1; }
   .used { margin-left: 18px; } .private { margin: -6px -12px; padding: 8px 12px; }
   .dbtn { min-height: 40px; padding: 0 13px; }
+  .feed { height: 560px; }
 
   .client { display: block; height: auto; } .side { padding: 0; }
   .guild { margin: 0; } .chans { display: flex; overflow-x: auto; padding: 8px; scrollbar-width: none; } .chans button { flex: none; min-height: 42px; padding: 0 12px; }
